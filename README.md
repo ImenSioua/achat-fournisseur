@@ -1,12 +1,8 @@
 \# Système de Gestion des Achats et des Fournisseurs
 
-
-
 \## Description
 
 Application web de gestion des achats et fournisseurs développée avec Spring Boot et Angular.
-
-
 
 \## Technologies
 
@@ -16,21 +12,16 @@ Application web de gestion des achats et fournisseurs développée avec Spring B
 
 \- \*\*Déploiement\*\* : Docker
 
-
-
 \## Lancer avec Docker
 
 ```bash
 
-git clone https://github.com/imenmanou-5/achat-fournisseur.git
-
+git clone https://github.com/ImenSioua/achat-fournisseur
 cd achat-fournisseur
 
 docker-compose up --build
 
 ```
-
-
 
 \## Accès
 
@@ -43,8 +34,3 @@ docker-compose up --build
 | Backend | http://localhost:8081 |
 
 | Swagger | http://localhost:8081/swagger-ui/index.html |
-
-
-
-
-
